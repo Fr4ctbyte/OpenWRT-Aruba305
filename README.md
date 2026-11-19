@@ -7,6 +7,7 @@ Patches and prebuilt images to run **OpenWrt 24.10.7** on the **Aruba Instant AP
 > - I haven't submitted to the OpenWRT project. Treat it as documentation and sharing, not a maintained fork.
 > - Work in progress: I've been tinkering with this AP for over a year.
 > - Expect some bugs. I've tested a lot, but a few things still need polish, and I might be wrong on some non-critical details.
+> - Confirmed working on the IAP-305. Support for the AP-305 has not yet been confirmed. See [Issue #3](https://github.com/Fr4ctbyte/OpenWRT-Aruba305/issues/3) for details. Thanks to [@Mimikrakra](https://github.com/Mimikrakra) for reporting this!
 
 ## Hardware
 
